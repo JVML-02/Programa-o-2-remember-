@@ -1,0 +1,1501 @@
+
+ //Gere um vetor de 8 números e inverta-o: troque o 1º com o último, 
+//o 2º com o penúltimo, e assim por diante.
+var v=[];
+var i;
+var j;
+var backup;
+
+para(i=0; i<8; i=i+1)
+{
+    v[i]=aleatório_entre(1,101);
+}
+
+j=tamanho(v)-1;
+
+escreva("Valores aleatorios: "+texto(v));
+
+para(i=0; i<4; i=i+1)
+{
+      backup=v[i];
+      v[i]=v[j];
+      v[j]=backup;
+      j=j-1;
+}
+
+escreva("Vetor invertido: "+texto(v));
+
+
+
+
+//Gere um vetor de 10 números e mostre-o ordenado em ordem crescente.
+var N = [];
+var j = 0;
+var i = 0;
+var backup;
+
+para(var i = 0; i < 10; i = i + 1)
+{
+  N[i] = aleatório_entre(1,10); 
+}
+
+escreva("valores aleatórios: " + texto(N));
+
+para(i = 0;       i < 10;     i = i + 1){
+  para(j = 0;     j < 10;     j = j + 1){    
+    se (N[i] < N[j]){
+      backup = N[i];
+      N[i] = N[j];
+      N[j] = backup;
+    }
+  }
+}
+ 
+escreva("Vetor em ordem crescente: " +texto(N));
+
+Mateo Valero Cortés
+
+É um renomado arquiteto te computadores nascido em 6 de agosto de 1952 Aragão, Mateo Valero Cortés é um renomado arquiteto de computadores e uma das figuras mais influentes do mundo no campo da computação de alto desempenho. Após passar por Saragoça e Madrid em sua juventude para estudar se estabeleceu definitivamente em Barcelona, onde se consolidou sua trajetória acadêmica e profissional.
+Valero formou-se em engenharia de telecomunicações pela Universidade Politécnica de Madrid em 1974 e obteve seu doutorado em engenharia de telecomunicações pela Universidade  Politécnica de Catalunha. Ele conciliou seu trabalho acadêmico com a criação e gestão de centros de pesquisa em computação de alto desempenho e transferência de tecnologia para empresas. 
+Entre 1990 e 1995, ele fundou e dirigiu o Centro Europeu de Paralelismo de Barcelona (CEPBA, sigla em espanhol) para realizar pesquisas fundamentais e aplicadas em computação paralela.
+De 1995 a 2000, foi diretor do C4, o Centro Catalão de Computação e Comunicações, coordenando as atividades realizadas pelo CEPBA e pelo Centro Catalão de Supercomputação (CESCA). 
+De outubro de 2000 a 2004, foi diretor do CIRI, o Instituto de Pesquisa CEPBA- IBM sobre computadores paralelos.
+Desde maio de 2004  ele é o fundador e diretor do Centro de Supercomputação de Barcelona  e, a partir de 2024 permanece diretor onde supervisionou o desenvolvimento dos sistemas MareNostrum e orientou uma linhagem de mais de 1.000 pesquisadores de doutorado, fruto de sua orientação direta a 58 alunos de doutorado. Ao unir pesquisa visionária em hardware com ciência colaborativa e global, Mateo Valero fez da supercomputação um pilar da inovação europeia. 
+Nesses centros, ele trabalhou para impulsionar diferentes redes de supercomputadores, tanto em nível nacional quanto internacional, como a Rede Espanhola de Supercomputadores (RES, sigla em espanhol), a Parceria para Computação Avançada na Europa (PRACE) e a Rede Latino-Americana de Supercomputadores (RISC, sigla em espanhol).
+Em 2013, ele ganhou uma Bolsa Avançada do Conselho Europeu de Investigação para realizar o projeto RoMoL sobre novas técnicas para construir chips multicore e os supercomputadores do futuro. 
+Valero dedicou sua carreira de pesquisa à investigação de técnicas para aprimorar o projeto de processadores e supercomputadores de alto desempenho, sendo pioneiro em projetos superescalares, vetoriais, VLIW, multithread e sistólicos muito antes de se tornarem comuns. Contrariando a opinião predominante da década de 1980, ele expressou sua convicção de que os processadores vetoriais dominariam os futuros supercomputadores. Hoje, ele é um dos principais defensores da autonomia dos chips europeus, liderando projetos de aceleradores RISC-V e sonhando com sistemas alimentados em grande parte por silício europeu. 
+
+Seus principais prêmios destacam-se a "tríplice coroa" da computação: o Prêmio Eckert-Mauchly em 2007, o Prêmio Seymour Cray em 2015, Prêmio Innovación y Ciencia (Prêmio Inovação e Ciência) no Premios Vanguardia 2024 
+ e o Prêmio Charles Babbage em 2017, entre muitos outros. Ele também é membro do IEEE e da ACM, além de Intel Distinguished Fellow. 
+
+fontes: https://en-wikipedia-org.translate.goog/wiki/Mateo_Valero?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt&_x_tr_pto=tc e https://www.hpcwire.com
+
+
+
+
+
+
+
+//Gere a Tabela de Pitágoras (tabuada) 6x6, onde cada célula é (linha+1) x (coluna+1).
+
+var n = 10;
+var tab = [];
+var i;
+var j;
+var resultado;
+
+para(i=0; i<n; i = i+1){
+ tab[i] = [];
+ escreva("=======");
+ escreva("Tabuada do "+texto(i));
+ para(j=0; j<n; j=j+1){
+ tab[i][j] = (i)*(j); 
+ resultado=i*j;
+ escreva(texto(i)+ "x" +texto(j)+"= "+texto(resultado));
+ }
+}
+
+
+
+
+
+
+
+
+Antes dos sistemas operacionais nos 1940/ 1950 os computadores eram manuais e grandes. Se utilizando chaves, cabos, painéis de controle, cartões perfurados e fitas de papel. Toda vez de executar uma tarefa era necessário preparar novamente para executar outra, onde se dependia quase totalmente de um operador manual
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+var matriz = [
+  [15, 40, 75],
+  [55, 85, 30],
+  [90, 10, 45]
+];
+
+var t=tamanho(matriz);
+var i;
+var j;
+
+função dp(){
+var soma=0;
+para(i=0; i<t; i=i+1){
+soma=soma+m[i][i];
+}
+escreva(soma);
+}
+
+função ds(){
+var soma=0;
+para(i=0; i<t; i=i+1){
+soma=soma+m[i][t-1-i];//(t-1-i)=tamanho real matriz - 
+}
+escreva(soma);
+}
+
+função somalinha(){
+var soma=[];
+var somalinha=0;
+para(i=0; i<t; i=i+1){
+para(j=0; j<t; j=j+1){
+somalinha=somalinha+m[i][j];
+}
+soma[i]=somalinha;
+somalinha=0;
+}
+para(i=0; i<t; i=i+1){escreva("Soma linha "+texto(i)+":"+texto(soma[i]));}
+}
+
+função somacoluna(){
+var soma=[];
+var somacoluna=0;
+para(i=0; i<t; i=i+1){
+para(j=0; j<t; j=j+1){
+somacoluna=somacoluna+m[j][i];
+}
+soma[i]=somacoluna;
+somacoluna=0;
+}
+para(i=0; i<t; i=i+1){escreva("Soma coluna "+texto(i)+":"+texto(soma[i]));}
+}
+
+função somatotal(){
+var soma=0;
+var somar=0;
+para(i=0; i<t; i=i+1){
+para(j=0; j<t; j=j+1){
+somar=somar+m[i][j];
+}
+soma=soma+somar;
+somar=0;
+}
+escreva("Soma total:"+texto(soma));
+}
+
+função media(){
+var soma=0;
+var somar=0;
+var tm=0;
+para(i=0; i<t; i=i+1){
+para(j=0; j<t; j=j+1){
+somar=somar+m[i][j];
+tm=tm+1;
+}
+soma=soma+somar;
+somar=0;
+}
+escreva("Soma total:"+texto(soma/tm));
+}
+
+
+var opcao = -1;
+enquanto (opcao != 0) {
+  escreva("===== MENU DE OPERAÇÕES =====");
+  escreva("0 - Sair");
+  escreva("1 - Soma da diagonal principal");
+  escreva("2 - Soma da diagonal secundária");
+  escreva("3 - Soma dos elementos de cada linha");
+  escreva("4 - Soma dos elementos de cada coluna");
+  escreva("5 - Soma de todos os elementos");
+  escreva("6 - Média de todos os elementos");
+
+  escreva("Digite a opção desejada:");
+  opcao = 1;
+
+  se(opcao==1){dp();}
+  se(opcao==2){ds();}
+  se(opcao==3){somalinha();}
+  se(opcao==4){somacoluna();}
+  se(opcao==5){somatotal();}
+  se(opcao==6){media();}
+  se(opcao>6){escreva("Opção Inválida");}
+  se(opcao<-1){escreva("Opção Inválida");}
+}
+
+
+
+
+
+
+
+
+----------------------------------------------------------------
+Python
+
+
+'''
+Preencha uma matriz 3 x 3 com 9 inteiros lidos do teclado. for aninhado input()
+
+Mostre a matriz, uma linha em cada linha da tela. for linha in m
+
+Buscar: peça linha e coluna e mostre o valor. m[i][j]
+
+Alterar: peça linha, coluna e o novo valor. m[i][j] = x
+
+Deletar: coloque None na posição informada e mostre a matriz. m[i][j] = None
+
+Calcule a soma da diagonal principal. m[i][i]
+
+Calcule a soma da diagonal secundária. m[i][2 - i]
+
+Mostre as duas somas na tela. print()
+
+'''
+m = []
+
+print("Criação da matriz: 3*3\n\n")
+for i in range(0,3,1):
+    m.append([])
+    for j in range(0,3,1):
+        valor= int(input(f"Digite o valor na posição [{i}][{j}]: "))
+        m[i].append(valor)
+
+
+while True:
+    print (" \nMenu de opções ")
+    print ("\n1 mostrar valor\n2 Alterar valor\n3 Deletar valor")
+    print("4 Calcular a soma da diagonal principal\n5 Calcular a soma da diagonal secundária \n0 Sair")
+    op = input("Opção: ")
+    
+    if op == "1":
+        print("[")
+        for linha in m:
+            print(linha)    
+        print("]") 
+    
+    elif op == "2":
+        linha=int(input("Linha do valor que deseja alterar: "))
+        coluna=int(input("Coluna do valor que deseja alterar: "))
+        Alteração_de_Valor = int(input("Valor: "))
+        
+        print("Valor antigo: ",m[linha][coluna])
+        m[linha][coluna]= Alteração_de_Valor
+        print("novo valor: ",  m[linha][coluna])
+    
+    elif op == "3":
+        linha=int(input("Linha do valor que deseja deletar: "))
+        coluna=int(input("Coluna do valor que deseja deletar: "))
+
+        print("Valor antigo: ", m[linha][coluna])
+        m[linha][coluna]= None
+        print("Novo valor: ",  m[linha][coluna])
+    
+    elif op == "4":
+        soma=0
+        for i in range(0,3,1):
+            if m[i][i]!=None:
+                print(m[i][i])
+                soma+=m[i][i]
+        print("Soma da diagonal principal: ", soma)
+        
+    elif op == "5":
+        soma=0
+        for i in range(0,3,1):
+            if m[i][2-i]!=None:
+                print(m[i][2 - i])
+                soma+=m[i][2 - i]
+                
+        print("Soma da diagonal secundária: ", soma)
+                
+    
+    elif op == "0":
+        break
+    
+    else:
+        print("Opção Inválida")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+'''
+1 Escreva criar e listar, com título padrão. append()
+titulo="Alunos"
+2 Escreva buscar: devolve o índice ou -1.
+in
+index()
+3 Escreva atualizar e excluir.
+lista[i] = novo
+pop(i)
+4 Monte o menu em laço que chama cada
+função.
+while True
+elif
+5 Teste com a lista passada para as funções,
+sem variável global.
+parâmetro
+lista
+'''
+
+=========================================================
+
+
+alunos = []
+while True:
+ print("1 Criar 2 Listar 3 Buscar")
+ print("4 Atualizar 5 Excluir ")
+ print(" 0 Sair")
+
+ op = input("Opção: ")
+    if op == "1":
+            nome_aluno = str(alunos, input("Nome dos alunos: "))
+    elif op == "2":
+            listar.append(alunos)
+    elif op == "3":
+            return lista.index(nome)
+            return -1
+    elif op == "4":
+            i = int(input("Índice: "))
+            atualizar(alunos, i, input("Novo nome: "))
+    elif op == "5":
+                i = int(input("Índice: "))
+             excluir(alunos, i)
+                elif op == "0":
+         break
+     
+     
+     
+     
+     
+ '''    
+     def criar(lista, nome):
+ lista.append(nome)
+def listar(lista, titulo="Alunos"):
+ print(titulo)
+ for i in range(len(lista)):
+ print(i, lista[i])
+def buscar(lista, nome):
+ if nome in lista:
+ return lista.index(nome)
+ return -1
+'''
+
+
+
+
+
+
+
+
+
+============================
+
+'''
+Exercício 1 Funções: CRUD de alunos com funções
+Descrição:
+Escrevacriar e listar, com título padrão.
+
+append()
+
+titulo="Alunos"
+
+Escrevabuscar: devolve o índice ou -1.
+
+in
+
+index()
+
+Escreva atualizar e excluir.
+
+lista[i] = novo
+
+pop(i)
+
+Monte o menu em laço que chama cada função.
+
+while True
+
+elif
+
+Teste com a lista passada para as funções, sem variável global.
+
+parâmetro
+
+
+'''
+
+
+lista_alunos = []
+
+def criar():
+    nome = input ("Digite o nome do aluno para Inserir: ")
+    lista_alunos.append(nome)
+    print(f"o nome inserido é: ", nome)
+
+def consultar():
+    nome = input ("Digite o nome do aluno para consultar: ")
+    for i in range(len(lista_alunos)):
+        posicao = -1                            # -1 significa "não encontrado"
+        if lista_alunos[i].lower() == nome.lower():
+            posicao = i
+            break                           # achou, para de procurar
+
+    if posicao != -1:
+        print(f"[OK] O aluno {lista_alunos[posicao]} está na posição {posicao}.")
+    else:
+        print(f"[AVISO] O aluno {nome} não está na lista.")
+        print("Lista atual:", lista_alunos)
+    
+def excluir():
+
+    print("Excluir por: 1 | Nome   2 | Posição")
+    r = input("Digite a opção: ")
+
+    if r == "1":
+        nome = input("Digite o nome do aluno para excluir: ")
+        posicao = -1
+
+        for i in range(len(lista_alunos)):
+            
+            if lista_alunos[i].lower() == nome.lower():
+                posicao = i
+                break
+
+        if posicao != -1:
+            excluido = lista_alunos.pop(posicao)    # pop() remove pela posição
+            print(f"[OK] O aluno {excluido} foi excluído.")
+
+        else:
+            print(f"[AVISO] O aluno {nome} não está na lista.")
+
+    elif r == "2":
+        
+        pos = int(input("Digite a posição para excluir: "))
+
+        if pos >= 0 and pos < len(lista_alunos):    # a posição existe?
+            excluido = lista_alunos.pop(pos)
+            print(f"[OK] O aluno {excluido} da posição {pos} foi excluído.")
+
+        else:
+            print(f"[AVISO] A posição {pos} não existe na lista.")
+
+    else:
+        print("[ERRO] Opção inválida.")
+
+    print("Lista atual:", lista_alunos)
+
+
+def ordenar():
+    print("Ordenar em: 1 | Crescente   2 | Decrescente")
+    r = input("Digite a opção: ")
+
+    if r == "1":
+        lista_alunos.sort(key=str.lower)            # compara tudo em minúsculas
+        print("[OK] Lista ordenada em ordem crescente.")
+
+    elif r == "2":
+        lista_alunos.sort(key=str.lower, reverse=True)
+        print("[OK] Lista ordenada em ordem decrescente.")
+
+    else:
+        print("[ERRO] Opção inválida.")
+
+    print("Lista atual:", lista_alunos)
+
+
+
+def maior():
+    
+    if len(lista_alunos) > 0:                       # max() dá erro em lista vazia
+        print(f"[OK] O último aluno na ordem alfabética é {max(lista_alunos, key=str.lower)}.")
+
+    else:
+        print("[AVISO] A lista está vazia.")
+
+    print("Lista atual:", lista_alunos)
+
+    
+def menor():
+
+    if len(lista_alunos) > 0:                       # min() dá erro em lista vazia
+        print(f"[OK] O primeiro aluno na ordem alfabética é {min(lista_alunos, key=str.lower)}.")
+
+    else:
+        print("[AVISO] A lista está vazia.")
+
+    print("Lista atual:", lista_alunos)
+
+    
+def mostrar():
+    print("Lista atual:", lista_alunos)
+    print(f"Quantidade de alunos: {len(lista_alunos)}")
+
+def atualizar():
+
+    nome = input("Digite o nome do aluno que será atualizado: ")
+
+    posicao = -1
+
+    for i in range(len(lista_alunos)):
+
+        if lista_alunos[i].lower() == nome.lower():
+
+            posicao = i
+
+            #break
+
+    if posicao != -1:
+
+        antigo = lista_alunos[posicao]
+
+        novo_nome = input("Digite o novo nome: ")
+
+        lista_alunos[posicao] = novo_nome           # troca o valor naquela posição
+
+        print(f"[OK] O aluno {antigo} agora se chama {novo_nome}.")
+
+    else:
+
+        print(f"[AVISO] O aluno {nome} não está na lista.")
+
+    print("Lista atual:", lista_alunos)
+
+
+
+    
+    
+
+
+while True:
+
+    print()
+    print("========== MENU ==========")
+    print("1 | Inserir um aluno")
+    print("2 | Consultar um aluno")
+    print("3 | Excluir um aluno")
+    print("4 | Ordenar a lista de alunos")
+    print("5 | Maior (último na ordem alfabética)")
+    print("6 | Menor (primeiro na ordem alfabética)")
+    print("7 | Mostrar todos os alunos")
+    print("8 | Atualizar o nome de um aluno")
+    print("0 | Sair")
+    print("==========================")
+
+    op = input("Digite a opção: ")
+
+
+    elif op == "6":    if op=="1":
+        criar()
+    
+    elif op=="2":
+        consultar()
+
+    elif op == "3":
+        excluir()
+
+    elif op == "4":
+        ordenar()
+
+    elif op == "5":
+        maior()
+        menor()
+
+    elif op == "7":
+        mostrar()
+
+    elif op == "8":
+        atualizar()
+
+
+    elif op == "0":
+
+        break
+
+
+
+    # ----- Opção inexistente -----
+    else:
+
+        print("[ERRO] Opção inválida. Escolha uma opção do menu.")
+
+        continue                                        # volta direto ao menu
+
+
+
+    # ----- Voltar ao menu ou sair -----
+
+    resposta = ""
+
+    while resposta != "1" and resposta != "0":          # repete até digitar 1 ou 0
+
+        print()
+
+        print("1 | Voltar ao menu   0 | Sair do programa")
+
+        resposta = input("Digite a opção: ")
+
+        if resposta != "1" and resposta != "0":
+
+            print("[ERRO] Opção inválida.")
+
+    if resposta == "0":
+
+        break
+
+
+
+print("Encerrando o programa. Até logo!")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+'''
+Desenvolva um programa em Python, organizado em funções, que gerencie uma turma de alunos por meio de um menu com as opções cadastrar, consultar, atualizar, excluir, listar e resumir a turma. Cada aluno deve ser um dicionário com matrícula, nome, idade, curso (sigla), módulo (de 1 a 8) e matéria preferida, e a turma deve ser uma lista que guarda todos esses dicionários. A matrícula identifica o aluno e não pode se repetir. A listagem pode ser ordenada por nome, idade ou módulo, e o resumo deve mostrar a média de idade, o aluno mais novo, o mais velho e quantos alunos há em cada módulo. Siga o padrão de mensagens das atividades anteriores ([OK], [ERRO] e [AVISO]) e considere que o usuário sempre digita valores válidos.
+'''
+turma= []
+
+def cadastrar():
+    Matricula= int(input("Digite a matrícula do aluno: "))
+    Nome= input("\n\nDigite um nome aluno: ")
+    Idade= int(input("\nDigite a idade do aluno: "))
+    Curso= input("\nDigite o curso do aluno: ")
+    Modulo= input("\nDigite o modulo do aluno: ")
+    Materia= input("\nDigite a materia favorita do aluno: ")
+    
+    
+    aluno = {
+    "matricula":Matricula,
+    "nome": Nome,
+    "idade": Idade,
+    "curso": Curso,
+    "modulo": Modulo,
+    "materia": Materia
+    }
+    
+    turma.append(aluno)
+    
+def buscar():  
+    ler= input("\n\nDigite o aluno que você deseja buscar: ")
+    if ler in turma:
+        print(f"aluno existe!(Graças a Deus) Seu nome é: {turma[ler]}")
+    else:
+        print("aluno não existe dentro da 'turma'\n\n")
+
+    
+def deletar():       
+    deletar= input("\n\nDigite o aluno que quer deletar: ")
+    if deletar in turma:
+        backup= turma.pop(deletar)
+        print("O aluno deletado foi: ", deletar)
+    
+    
+    else:
+        print("o aluno não existe dentro da 'turma'\n\n")
+
+'''
+def alterar():
+    alt= input("\n\nDigite o aluno que vai alterar: ")
+    altq= int(input("Digite a nova alteração:"))
+    
+    if aluno in turma:
+        print("aluno alterado!\n\n")
+        turma[] = aluno
+    
+    else:
+        print("Produto não existente!\n\n")
+
+'''
+
+def listar():
+    print("\n")
+    for aluno in turma: 
+        for C,V in aluno.items():
+            print(f"{C}: {V}")
+    
+   # print(": ", sum(turma.values()))
+    
+    #o resumo deve mostrar a média de idade, o aluno mais novo, o mais velho e quantos alunos há em cada módulo.
+
+
+
+while True:
+    print("\n0- Sair do programa")
+    print("1- Cadastrar um aluno")
+    print("2- Consultar um aluno")
+    print("3- Excluir um aluno")
+    print("4- Listar a turma")
+    print("5- Resumo da turma")
+
+    op= int(input("Digite a opção desejada: "))
+    
+    if op==0:
+        break
+    
+    elif op==1:
+        cadastrar()
+    
+    elif op==2:
+        buscar()
+    
+    elif op==3:
+        deletar()
+    
+    elif op==4:
+        listar()
+        print("")
+            
+    elif op==5:
+      #  resumo()
+        print("")
+        
+    else:
+        print("\nOpção Inválida!")
+
+
+
+
+
+
+
+
+
+
+
+'''
+Desenvolva um programa em Python, organizado em funções, que gerencie uma turma de alunos por meio de um menu com as opções cadastrar, consultar, atualizar, excluir, listar e resumir a turma. Cada aluno deve ser um dicionário com matrícula, nome, idade, curso (sigla), módulo (de 1 a 8) e matéria preferida, e a turma deve ser uma lista que guarda todos esses dicionários. A matrícula identifica o aluno e não pode se repetir. A listagem pode ser ordenada por nome, idade ou módulo, e o resumo deve mostrar a média de idade, o aluno mais novo, o mais velho e quantos alunos há em cada módulo. Siga o padrão de mensagens das atividades anteriores ([OK], [ERRO] e [AVISO]) e considere que o usuário sempre digita valores válidos.
+'''
+turma= []
+
+def cadastrar():
+    Matricula= int(input("\nMatrícula..: "))
+    Nome= input("Aluno......: ")
+    Idade= int(input("Idade......: "))
+    Curso= input("Curso......: ")
+    Modulo= input("Modulo.....: ")
+    Materia= input("Materia.....: ")
+    
+    
+    aluno = {
+    "matricula":Matricula,
+    "nome": Nome,
+    "idade": Idade,
+    "curso": Curso,
+    "modulo": Modulo,
+    "materia": Materia
+    }
+    
+    turma.append(aluno)
+ 
+  
+def buscar(turma, Matricula):  
+    ler= input("\n\nDigite o aluno que você deseja buscar: ")
+    for aluno in turma:
+        if aluno["matricula"] == Matricula:
+            print(f"aluno existe!(Graças a Deus) Seu nome é: {turma[ler]}")
+        else:
+            print("aluno não existe dentro da 'turma'\n\n")
+    return None
+
+    
+def excluir():       
+    excluir= input("\n\nDigite o aluno que quer excluir: ")
+    if excluir in turma:
+        backup= turma.pop(excluir)
+        print("O aluno deletado foi: ", excluir)
+    
+    
+    else:
+        print("o aluno não existe dentro da 'turma'\n\n")
+
+'''
+def alterar():
+    alt= input("\n\nDigite o aluno que vai alterar: ")
+    altq= int(input("Digite a nova alteração:"))
+    
+    if aluno in turma:
+        print("aluno alterado!\n\n")
+        turma[] = aluno
+    
+    else:
+        print("Produto não existente!\n\n")
+
+'''
+
+def listar():
+    print("\n")
+    for aluno in turma: 
+        for C,V in aluno.items():
+            print(f"{C}: {V}")
+        print("")
+    
+   # print(": ", sum(turma.values()))
+    
+    #o resumo deve mostrar a média de idade, o aluno mais novo, o mais velho e quantos alunos há em cada módulo.
+
+
+
+while True:
+    print("\n0- Sair do programa")
+    print("1- Cadastrar um aluno")
+    print("2- Buscar um aluno")
+    print("3- Excluir um aluno")
+    print("4- Listar a turma")
+    print("5- Resumo da turma")
+
+    op= int(input("Digite a opção desejada: "))
+    
+    if op==0:
+        break
+    
+    elif op==1:
+        cadastrar()
+    
+    elif op==2:
+        buscar()
+    
+    elif op==3:
+        deletar()
+    
+    elif op==4:
+        listar()
+        print("")
+            
+    elif op==5:
+      #  resumo()
+        print("")
+        
+    else:
+        print("\nOpção Inválida!")
+
+============================================================
+
+
+
+
+'''
+1 Crie conjuntos.py com uma turma de teste
+de 4 alunos
+2 Monte o set cursos com for e add
+3 Monte o set materias com as matérias
+preferidas
+4 Tire uma matéria com discard
+5 Compare dois sets com |, & e - e mostre com
+print
+'''
+turma =[
+ {"nome": "Pedro", "curso": "TDS", "materias": ["Python", "Redes"]},
+ {"nome": "Davi", "curso": "SER", "materias": ["Redes", "Web"]},
+ {"nome": "Luiza", "curso": "TDS", "materias": ["Python", "Redes"]},
+ {"nome": "Daniel", "curso": "TDS", "materias": ["Redes", "Web"]},
+ 
+    
+    
+    
+    
+    
+]
+
+
+cursos= set()
+for aluno in turma:
+    cursos.add(aluno["curso"])
+
+materias= set()
+for aluno in turma:
+    for materia in aluno["materias"]:
+        materias.add(materia)
+    
+materias.discard("Banco")
+
+grupo_a = set(turma[0]["materias"])
+grupo_b = set(turma[1]["materias"])
+
+print("Cursos:", cursos)
+print("Materias:", materias)
+print("juntos/união:", grupo_a|grupo_b)
+print("em comum/intersecção:", grupo_a & grupo_b)
+print("Só o grupo A/diferença:", grupo_a - grupo_b)
+
+
+
+
+==========================================================
+
+'''
+Desenvolva um programa em Python, organizado em funções, que gerencie uma turma de alunos por meio de um menu com as opções cadastrar, consultar, atualizar, excluir, listar e resumir a turma. Cada aluno deve ser um dicionário com matrícula, nome, idade, curso (sigla), módulo (de 1 a 8) e matéria preferida, e a turma deve ser uma lista que guarda todos esses dicionários. A matrícula identifica o aluno e não pode se repetir. A listagem pode ser ordenada por nome, idade ou módulo, e o resumo deve mostrar a média de idade, o aluno mais novo, o mais velho e quantos alunos há em cada módulo. Siga o padrão de mensagens das atividades anteriores ([OK], [ERRO] e [AVISO]) e considere que o usuário sempre digita valores válidos.
+'''
+
+
+
+turma= []
+
+def cadastrar():
+    Matricula= int(input("\nMatrícula..: "))
+    Nome= input("Aluno......: ")
+    Idade= int(input("Idade......: "))
+    Curso= input("Curso......: ")
+    Modulo= input("Modulo.....: ")
+    Materia= input("Materia.....: ")
+    
+    
+    aluno = {
+    "matricula":Matricula,
+    "nome": Nome,
+    "idade": Idade,
+    "curso": Curso,
+    "modulo": Modulo,
+    "materia": Materia
+    }
+    
+    turma.append(aluno)
+ 
+  
+def buscar():  
+    ler= input("\n\nDigite o aluno que você deseja buscar: ")
+    for aluno in turma:
+        if aluno["nome"] == ler:
+            print(f"aluno existe!(Graças a Deus) Seu nome é: {aluno}")
+        else:
+            print("aluno não existe dentro da 'turma'\n\n")           
+    return None
+
+    
+def excluir(): 
+    Cont=0      
+    excluir= input("\n\nDigite o aluno que quer excluir: ")
+    for aluno in turma:
+        if aluno["nome"] == excluir:
+            backup= turma.pop(Cont)
+            print("O aluno deletado foi: ", backup)
+        Cont+= 1
+        
+    
+    else:
+        print("o aluno não existe dentro da 'turma'\n\n")
+
+
+def alterar():
+    alt= input("\n\nDigite o aluno que vai alterar: ")
+   
+    
+    for aluno in turma:
+        if aluno["nome"] == alt:
+            altq= (input("Digite a nova alteração: "))
+            aluno["nome"] = altq
+        print("aluno alterado!\n\n")
+        return
+
+
+    print("aluno não existente!\n\n")
+
+
+
+def listar():
+    print("\n")
+    for aluno in turma: 
+        for C,V in aluno.items():
+            print(f"{C}: {V}")
+        print("")
+
+
+'''
+ Crie a opção 6 | Resumo, que usa set para mostrar os cursos e as
+matérias preferidas sem repetir. Desafio: exportar em CSV.
+
+'''       
+def resumo():
+#import json
+    idades = set()
+    for aluno in turma:
+        idades.add(aluno["idade"])
+print("Conjunto das idades dos alunos: ", idades)
+print("Média das idades:", sum(idades)/len(idades))
+
+materias = set()
+for
+    
+    
+   # print(": ", sum(turma.values()))
+    
+    #o resumo deve mostrar a média de idade, o aluno mais novo, o mais velho e quantos alunos há em cada módulo.
+
+
+
+while True:
+    print("\n0- Sair do programa")
+    print("1- Cadastrar um aluno")
+    print("2- Buscar um aluno")
+    print("3- Excluir um aluno")
+    print("4- Listar a turma")
+    print("5- Alterar da turma")
+    print("6- Resumo da turma")
+
+    op= int(input("Digite a opção desejada: "))
+    
+    if op==0:
+        break
+    
+    elif op==1:
+        cadastrar()
+    
+    elif op==2:
+        
+        buscar()
+        
+    elif op==3:
+        excluir()
+    
+    elif op==4:
+        listar()
+        print("")
+            
+    elif op==5:
+        alterar()
+        print("")
+        
+    elif op==6:
+        resumo()
+        
+        
+    else:
+        print("\nOpção Inválida!")
+
+
+
+-------------------------------------------------------------------------------
+CARACTERÍSTICAS TÉCNICAS DO PC LAB F52			
+Aluno(a):_____________________________________  Turma: MOD 2 ARQ  Data: 16/11/2026
+
+
+
+CARACTERÍSTICAS TÉCNICAS DO PC - LAB F52
+
+
+
+Objetivo: identificar os principais componentes do computador que você está usando e entender o que cada especificação significa.
+
+Modelo do computador: marca e modelo (ex.: Dell OptiPlex 3080)
+
+Onde achar: Win + R > `msinfo32` > "Fabricante do sistema" e "Modelo do sistema", ou na etiqueta do gabinete.*
+
+
+
+1. Processador (CPU)
+
+? Marca e modelo : AMD RYZEN 5 PRO 5655GE
+
+? Frequência (clock) base, em GHz : 3,40 GHz
+
+? Número de núcleos e de processadores lógicos (threads): 6 E 12
+
+? Tamanho das memórias cache L1, L2 e L3: 384KB, 3,0MB E 16,0 MB
+
+Onde achar: Ctrl + Shift + Esc > Gerenciador de Tarefas > Desempenho > CPU.
+
+
+
+
+2. Memória RAM
+
+? Capacidade total (GB): 16,0 GB
+
+? Tipo (DDR3, DDR4 ou DDR5): DDR4
+
+? Velocidade (MHz ou MT/s): MT/S
+
+? Quantos slots estão em uso e quantos existem: 6,6 GB  & 8,8 GB
+
+Onde achar: Gerenciador de Tarefas > Desempenho > Memória. Se o tipo DDR não aparecer, pesquise pelo modelo do computador ou do processador.
+
+
+
+3. Armazenamento
+
+? Tipo: HD ou SSD?: SSD
+
+? Capacidade total e espaço livre (GB): 477 GB
+
+? Interface: SATA ou NVMe?: NVMe
+
+Onde achar: Gerenciador de Tarefas > Desempenho > Disco, e Explorador de Arquivos > Este Computador.
+
+
+
+4. Fonte de alimentação
+
+Pesquise na internet pelo modelo do computador e responda:
+
+? Potência da fonte (W) : 65W ou 90W (geralmente bivolt automático 100-240V).
+
+? Tensão de entrada (V): 127 V, 220 V ou bivolt? :  Fonte externa com cabo de força destacável (padrão AC/DC).
+
+
+
+5. Sistema operacional
+
+? Nome e edição (ex.: Windows 11 Pro): Windows 11 Pro 
+
+? Versão (ex.: 24H2) : 25H2
+
+? Arquitetura: 64 bits (x64) ou 32 bits (x86)? : Sistema operacional de 64 bits, processador baseado em x64
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--------------------------------------------------------------------
+
+
+# ============================================================
+# cadastro.py  •  A LÓGICA do Cadastro de Alunos da Turma (back-end)
+# Cadastrar, Consultar, Atualizar, Excluir e Listar
+# Cada aluno é um dicionário; a turma é uma lista de dicionários
+# ============================================================
+# ATIVIDADE
+#   A tela (interface.py) já está pronta e chama as funções deste
+#   arquivo. Sua tarefa é completar as 5 FUNÇÕES DA PARTE 2.
+#   Procure os blocos marcados com  >>> COMPLETE AQUI <<<
+#
+#   Diferença para a versão com menu:
+#   Aqui as funções NÃO usam input() nem print().
+#   Elas RECEBEM os dados por parâmetros e DEVOLVEM o resultado
+#   com return. Quem lê e mostra na tela é o arquivo interface.py.
+#
+#   Padrão das mensagens devolvidas:
+#     Sucesso:  "[OK] ..."
+#     Erro:     "[ERRO] ..."
+#     Aviso:    "[AVISO] ..."
+#
+#   Para testar: execute o arquivo interface.py
+# ============================================================
+
+import json
+import os
+
+# Nomes bonitos para exibir cada chave do dicionário do aluno
+rotulos = {
+    "nome": "Nome",
+    "idade": "Idade",
+    "materia_preferida": "Matéria preferida",
+}
+
+turma = []                              # lista de dicionários
+
+# O arquivo turma.json fica na mesma pasta deste programa
+PASTA = os.path.dirname(os.path.abspath(__file__))
+ARQUIVO = os.path.join(PASTA, "turma.json")
+
+
+# ============================================================
+# PARTE 1: FUNÇÕES PRONTAS (use, mas não precisa alterar)
+# ============================================================
+
+def carregar_arquivo():
+    # Lê o arquivo turma.json (se existir) e coloca os alunos na lista
+    if os.path.exists(ARQUIVO):
+        with open(ARQUIVO, "r", encoding="utf-8") as arquivo:
+            dados = json.load(arquivo)
+        turma.clear()
+        turma.extend(dados)
+
+
+def salvar_arquivo():
+    # Grava a lista inteira no arquivo turma.json
+    with open(ARQUIVO, "w", encoding="utf-8") as arquivo:
+        json.dump(turma, arquivo, ensure_ascii=False, indent=4)
+
+
+def buscar(nome):
+    # Procura o aluno pelo nome, ignorando maiúsculas e minúsculas.
+    # Devolve o registro (dicionário) do aluno ou None se não encontrar.
+    for registro in turma:
+        if registro["nome"].lower() == nome.strip().lower():
+            return registro
+    return None
+
+
+def idade_valida(idade):
+    # A idade chega da tela como texto. Ela é válida se tiver só dígitos.
+    return idade.strip().isdigit()
+
+
+def total():
+    return len(turma)
+
+
+# ============================================================
+# PARTE 2: COMPLETE AS 5 FUNÇÕES ABAIXO
+# As validações já estão prontas. Você escreve a parte que
+# trabalha com a LISTA turma e com o DICIONÁRIO de cada aluno.
+# ============================================================
+
+# ------------------------------------------------------------
+# 1. CADASTRAR
+# ------------------------------------------------------------
+def cadastrar(nome, idade, materia_preferida):
+    nome = nome.strip()
+    if nome == "":
+        return "[ERRO] Digite o nome do aluno."
+    if buscar(nome) is not None:
+        return f"[AVISO] O aluno {nome} já está cadastrado."
+    if not idade_valida(idade):
+        return "[ERRO] A idade precisa ser um número inteiro."
+    
+    registro ={"nome": nome,
+               "idade": idade,
+               "materia_preferida": materia_preferida.strip()
+    }
+    
+    turma.append(registro)
+    
+    salvar_arquivo()
+
+    # >>> COMPLETE AQUI <<<
+    # a) Crie um DICIONÁRIO chamado registro com 3 chaves:
+    #       "nome"              recebe o nome
+    #       "idade"             recebe a idade convertida com int()
+    #                           (ela chega da tela como texto)
+    #       "materia_preferida" recebe materia_preferida.strip()
+    # b) Adicione o dicionário no final da lista turma.
+    #    Dica: qual método das listas adiciona um item no final?
+    # c) Chame salvar_arquivo() para gravar no turma.json
+    # d) Devolva a mensagem: f"[OK] O aluno {nome} foi cadastrado."
+
+    return "[AVISO] A função cadastrar() ainda não foi feita."   # apague esta linha
+
+
+# ------------------------------------------------------------
+# 2. CONSULTAR
+# Devolve DUAS coisas: a mensagem e o registro encontrado (ou None)
+# ------------------------------------------------------------
+def consultar(nome):
+    if nome.strip() == "":
+        return "[ERRO] Digite o nome do aluno para consultar.", None
+    registro = buscar(nome)
+    if registro is None:
+        return f"[AVISO] O aluno {nome} não está cadastrado.", None
+
+    if i in range (len(turma)):
+        for j in turma[i]:
+            
+            if nome == j["nome"]:
+
+                print(f"Informações do aluno {j["nome"]}:")
+                for k, l in j.items():
+                    print(k," : ", l, end=" ")
+                    
+                return
+                
+# ------------------------------------------------------------
+# 3. ATUALIZAR
+# O nome identifica o aluno e não pode ser alterado.
+# Só são alterados os campos que vierem preenchidos.
+# ------------------------------------------------------------
+def atualizar(nome, idade, materia_preferida):
+    if nome.strip() == "":
+        return "[ERRO] Digite o nome do aluno que será atualizado."
+    registro = buscar(nome)
+    if registro is None:
+      
+    print("O que quer alterar? (O nome não pode ser alterado)")
+    op = int(input("1- Idade. 2- Matéria"))
+    
+    if op == 1:
+        for i in range(len(turma)):
+            for j in turma[i]:
+                if idade.strip() !="":
+                    if not idade_valida(idade)
+        return f"[AVISO] O aluno {nome} não está cadastrado."
+    
+    alteracoes = []                     # lista com a descrição do que mudou
+
+    if idade.strip() != "":
+        if not idade_valida(idade):
+            return "[ERRO] A idade precisa ser um número inteiro."
+
+        # >>> COMPLETE AQUI (idade) <<<
+        # Se int(idade) for DIFERENTE do valor guardado em registro["idade"]:
+        #   a) adicione na lista alteracoes um texto como
+        #        f"idade de {valor antigo} para {valor novo}"
+        #   b) troque o valor da chave "idade" no dicionário registro
+        #      (atenção: faça o passo a ANTES, senão perde o valor antigo)
+        pass                            # apague o pass quando escrever seu código
+
+    if materia_preferida.strip() != "":
+
+        # >>> COMPLETE AQUI (matéria preferida) <<<
+        # Faça o mesmo para a chave "materia_preferida":
+        # se materia_preferida.strip() for diferente do valor guardado,
+        # registre a alteração na lista e troque o valor no dicionário.
+        pass                            # apague o pass quando escrever seu código
+
+    if len(alteracoes) == 0:
+        return f"[AVISO] Nenhum dado de {registro['nome']} foi alterado."
+
+    salvar_arquivo()
+    return f"[OK] {registro['nome']}: " + ", ".join(alteracoes) + "."
+
+
+# ------------------------------------------------------------
+# 4. EXCLUIR
+# A confirmação ("tem certeza?") já é feita pela interface.
+# ------------------------------------------------------------
+def excluir(nome):
+    if nome.strip() == "":
+        return "[ERRO] Digite o nome do aluno para excluir."
+    registro = buscar(nome)
+    if registro is None:
+        return f"[AVISO] O aluno {nome} não está cadastrado."
+
+    # >>> COMPLETE AQUI <<<
+    # a) Remova da lista turma o dicionário que está em registro.
+    #    Dica: qual método das listas apaga um item pelo seu valor?
+    # b) Chame salvar_arquivo()
+    # c) Devolva a mensagem: f"[OK] O aluno {registro['nome']} foi excluído."
+
+
+
+
+# ------------------------------------------------------------
+# 5. LISTAR
+# A tabela da tela mostra os alunos que esta função devolver.
+# ------------------------------------------------------------
+def listar():
+
+    # >>> COMPLETE AQUI <<<
+    # Devolva uma NOVA lista com todos os alunos, na ordem de cadastro:
+    # a) Crie uma lista vazia chamada alunos
+    # b) Percorra a lista turma com um for
+    # c) Adicione cada registro na lista alunos
+    # d) Devolva a lista alunos
+    #
+    # Desafio extra: devolver os alunos em ordem alfabética de nome.
+
+    return []                           # apague esta linha
+
+Onde achar: Configurações > Sistema > Sobre.
+
+
+
+RESPONDA: Com base no que você encontrou, este computador serviria para edição de vídeo? Justifique citando as caracteristicas tecnicas do PC.
